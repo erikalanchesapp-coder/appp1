@@ -1,0 +1,6 @@
+{
+  "name": "FornoCheck — Checklist Delivery de Pizzas",
+  "description": "App de checklist operacional para delivery de pizzas com conferência por partes, controle de quantidades, lista automática de compras e histórico de turnos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
